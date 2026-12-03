@@ -4,11 +4,11 @@
 Endterm group project: a working prototype of an information system for a blood centre in Almaty.
 
 ##**Group Members**
-1-Boranov Daniyar
-2-Ryskul Daulet 
-3-Ospanova Zarina
-4-Zhakyp Amir 
-5-Elshibai Ulzhalgas
+| 1-Boranov Daniyar |
+| 2-Ryskul Daulet |
+| 3-Ospanova Zarina |
+| 4-Zhakyp Amir |
+| 5-Elshibai Ulzhalgas |
 
 ## Repository contents
 | Path | What it is |
