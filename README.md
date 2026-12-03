@@ -3,6 +3,13 @@
 **AI-Powered Blood Donation and Inventory Management Information System**
 Endterm group project: a working prototype of an information system for a blood centre in Almaty.
 
+##**Group Members**
+1-Boranov Daniyar
+2-Ryskul Daulet 
+3-Ospanova Zarina
+4-Zhakyp Amir 
+5-Elshibai Ulzhalgas
+
 ## Repository contents
 | Path | What it is |
 |---|---|
@@ -32,3 +39,6 @@ Endterm group project: a working prototype of an information system for a blood 
 
 ## Data
 All records are **synthetic**, generated for this project from public figures for the Almaty City Blood Centre (28 hospitals, 110–120 transfusions a day, about 1 in 5 donors deferred) and scaled to about 10%. Period: 3 Dec 2024 – 2 Dec 2026.
+
+## Chekpoints
+**Part-1** https://canva.link/ra2qv6q1bgi7iby
